@@ -1,0 +1,6 @@
+# Keep meeting material and local tooling out of the public repo
+*.csv
+*.txt
+*.pptx
+.claude/
+.DS_Store
